@@ -1,0 +1,13 @@
+{
+  "name": "student-table-app",
+  "version": "1.0.0",
+  "description": "Dynamic student table running on localhost",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  }
+}
